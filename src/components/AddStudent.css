@@ -1,0 +1,68 @@
+.div11{
+    background-color: rgb(41, 39, 37);
+    padding: 70px 90px;
+}
+.div11 input{
+    padding: 8px ;
+    max-width: 100%;
+    margin: 15px;
+    background-color: rgb(27, 27, 22);
+}
+.div11 label{
+    color: rgb(9, 106, 136);
+}
+.clah1{
+    color: rgb(204, 117, 10);
+    text-align: center;
+}
+p{
+    color: rgb(14, 221, 221);
+}
+button{
+    border-bottom: 10px;
+    background-color: rgb(5, 63, 138);
+}
+button:hover{
+    background-color: rgb(1, 31, 21);
+}
+.section1{
+    text-align: center !important;
+    background-color: rgb(53, 53, 53);
+    
+}
+
+
+.div11 input {
+  width: 100%;
+  padding: 8px 10px;
+  margin: 5px 0 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.div11 p {
+  color: rgb(204, 5, 5);
+  margin: 0 0 10px;
+  font-size: 0.9em;
+}
+
+.div11 ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.clalist li {
+  background-color: #302f2f;
+  padding: 20px;
+  margin-bottom: 8px;
+  border-radius: 15px;
+  color: #f1fdda;
+  text-align: start;
+  list-style-type:none;
+} 
+.clalist h2{
+    color: rgb(199, 173, 144);
+}
+.clalist h3{
+    color: rgb(98, 204, 169);
+}

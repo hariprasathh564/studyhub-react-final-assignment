@@ -1,0 +1,54 @@
+.back{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-style: ridge ;
+  border-color: rgb(7, 247, 235);
+  border-width: 0.5px;
+  background-color: rgb(43, 42, 42);
+  color: rgb(62, 129, 155);
+  text-align: center;
+  gap:10px;
+  border-radius: 10px;
+  margin: 20px auto;
+  width: 100%;
+  font-size: larger;
+}
+.back p{
+  color: rgb(122, 163, 149);
+}
+.SecDev{
+  text-align: center;
+  color: rgb(136, 134, 131);
+}
+.EachBox{
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 40px;
+  box-sizing: border-box;
+  color: rgb(62, 129, 155);
+}
+.boxes{
+    background: rgb(45, 45, 51);
+    padding: 20px;
+    text-align: center;
+    width: 300px;
+    border: 1px solid rgb(7, 247, 235); 
+    border-radius: 20px;
+ }
+ button{
+  color: rgb(22, 3, 3);
+  background-color: rgb(72, 167, 167);
+  font-size: larger;
+  padding: 10px;
+  margin-bottom: 10px;
+ }
+ button:hover{
+  color: rgb(2, 90, 253) !important;
+ }
+
+.boxes p{
+  color: rgb(122, 163, 149);
+  font-size: large;
+}
